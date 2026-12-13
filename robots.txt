@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://meesaqhussainsaqi.github.io/portfolio/sitemap.xml
+Sitemap: https://meesaqhussain.github.io/portfolio/sitemap.xml
